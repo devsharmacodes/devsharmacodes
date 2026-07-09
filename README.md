@@ -2,7 +2,7 @@
 <h3 align="center">ECE Undergrad @ Gurukul Kangri (Deemed to be University) | Building toward ML/AI Engineering</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E97F7&center=true&vCenter=true&width=600&lines=Classical+ML+%7C+Deep+Learning+%7C+Reinforcement+Learning;Building+Dueling+Double+DQN+Agents;Deploying+Models+with+FastAPI+%26+Streamlit;Currently+exploring+Transformers+%26+LLMs" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2E97F7&center=true&vCenter=true&width=750&lines=Classical+ML+%7C+Deep+Learning+%7C+Reinforcement+Learning;Building+Dueling+Double+DQN+Agents;Deploying+Models+with+FastAPI+%26+Streamlit;Currently+exploring+Transformers+%26+LLMs" alt="Typing SVG" />
 </p>
 
 <p align="center">
