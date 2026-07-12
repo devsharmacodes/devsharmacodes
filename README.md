@@ -2,11 +2,20 @@
 <h3 align="center">ECE Undergrad @ Gurukul Kangri (Deemed to be University) | Building toward ML/AI Engineering</h3>
 
 <p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E97F7,100:8A2BE2&height=200&section=header&text=Welcome%20to%20my%20profile!&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35" />
+</p>
+
+<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2E97F7&center=true&vCenter=true&width=750&lines=Classical+ML+%7C+Deep+Learning+%7C+Reinforcement+Learning;Building+Dueling+Double+DQN+Agents;Deploying+Models+with+FastAPI+%26+Streamlit;Currently+exploring+Transformers+%26+LLMs" alt="Typing SVG" />
 </p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Signature.gif" width="400"/>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=devsharmacodes&style=for-the-badge&color=blueviolet" alt="Profile views"/>
+  <img src="https://img.shields.io/github/followers/devsharmacodes?style=for-the-badge&color=blue&label=Followers"/>
 </p>
 
 ---
@@ -19,6 +28,10 @@
 - 🧪 Empirical mindset: I run experiments to completion before changing approach
 - 🕹️ Currently building a **Dueling Double DQN** agent that plays Flappy Bird
 - 📫 Open to ML/AI internship & entry-level opportunities
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/main/images/a-white-cat-lifting-weights.gif" width="250">
+</p>
 
 ---
 
@@ -112,6 +125,19 @@
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=devsharmacodes&theme=tokyo-night" width="90%"/>
 </p>
 
+<p align="center">
+  <img src="https://github-readme-trophy.vercel.app/?username=devsharmacodes&theme=tokyonight&no-frame=true&margin-w=15&row=1" />
+</p>
+
+<!--
+  🐍 Contribution Snake Animation
+  This requires a one-time GitHub Actions setup (see note below the README).
+  Once set up, it renders an animated snake eating your contribution graph.
+-->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devsharmacodes/devsharmacodes/output/github-contribution-grid-snake.svg" alt="Snake animation" width="90%"/>
+</p>
+
 ---
 
 ### 🌱 Currently Learning
@@ -119,6 +145,10 @@
 - Transformer architectures & attention mechanisms
 - Fine-tuning and prompt engineering with LLM APIs
 - Advanced RL: PPO, Actor-Critic methods
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/main/images/a-cute-robot-icon.gif" width="150">
+</p>
 
 ---
 
@@ -134,3 +164,7 @@
 </p>
 
 <p align="center"><i>⭐️ From <a href="#">Aryan</a> — thanks for stopping by!</i></p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,100:2E97F7&height=120&section=footer" />
+</p>
